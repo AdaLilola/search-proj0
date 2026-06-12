@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Search</title>
+    </head>
+    <style>
+        input[type="text"] {
+            width: 500px;
+            padding: 8px;
+        }
+        .grid a {
+            margin-left: 15px;
+            text-decoration: none;
+            color: #202124;
+            font-size: 14px;
+        }
+         .grid {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+        }
+        .form{
+            display: flex;
+            text-align: left;
+            flex-direction: column;
+            margin-bottom: 15px;
+            padding: 0px;
+            /* max-width: 400px; */
+        }
+        button {
+            background-color: #4d90fe;
+            color: white;
+            border: 2px solid #acbed1;
+            border-radius: 4px;
+            font-size: 14px;
+            margin: 0 5px;
+            padding: 10px 20px;
+            cursor: pointer;
+        }
+        .buttons{
+            margin-top: 20px;
+        }
+    </style>
+    <body>
+        <form action="https://www.google.com/search" method="GET">
+
+            <div class="form">
+            <label for="allwords">All these words:</label>
+                <input type="text" name="as_q" id="allwords" placeholder="allwords">
+            </div>
+
+            <div class="form">
+            <label for="thisExactWordOrPhrase">This exact word or phrase:</label>
+            <input type="text" name="as_epq" id="exactwordsorphrase" placeholder="this exact word or phrase">
+            </div>
+
+        
+            <div class="form">
+                <label for="allwords">Any of these words:</label>
+                <input type="text" name="as_oq" id="anywords" placeholder="any of these words">
+            </div>
+            
+            <div class="form">
+                <label for="allwords">None of these words:</label>
+                <input type="text" name="as_eq" id="nowords" placeholder="None of these words">
+               </div>
+
+                <div class="buttons">
+                    <button type="submit">Advanced Search</button>
+                </div>
+
+            <div class="grid">
+            <a href="./index.html">Google Search</a>
+            </div>
+        </form>
+    </body>
+</html>

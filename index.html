@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Search</title>
+    </head>
+    <style>
+        .grid a {
+            margin-left: 15px;
+            text-decoration: none;
+            color: #202124;
+            font-size: 14px;
+        }
+         .grid {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+        }
+        body {
+            font-family: Arial, sans-serif;
+        }
+        .center{
+            display: flex;
+            flex-direction: column;   /* stack input + button */
+            align-items: center;      /* center horizontally */
+            margin-top: 150px;      /*push down a bit*/
+        }
+        .search-box {
+            width: 580px;
+            padding: 12px 20px;
+            border-radius: 24px;
+            border: 1px solid #dfe1e5;
+            font-size: 16px;
+            outline: none;
+        }
+
+        .search-box:hover,
+        .search-box:focus {
+            box-shadow: 0 1px 6px rgba(32,33,36,0.28);
+            border-color: rgba(223,225,229,0);
+        }
+
+        .buttons {
+            margin-top: 20px;
+            display: flex;
+            gap: 10px;
+        }
+
+        .buttons input {
+            background-color: #f8f9fa;
+            border: 1px solid #f8f9fa;
+            border-radius: 4px;
+            color: #3c4043;
+            font-size: 14px;
+            padding: 10px 16px;
+            cursor: pointer;
+        }
+
+        .buttons input:hover {
+            border: 1px solid #dadce0;
+            box-shadow: 0 1px 1px rgba(0,0,0,0.1);
+        }
+        button:hover {
+            border: 1px solid #dadce0;
+            box-shadow: 0 1px 1px rgba(0,0,0,0.1);
+        }
+        .buttons {
+            margin-top: 20px;
+            display: flex;
+            gap: 10px;
+        }
+
+</style>
+    <body>
+        <form action="https://www.google.com/search" method="GET">
+            <div class="center">
+                <input type="text" name="q" placeholder="Search Google" class="search-box">
+
+                
+                <div class="buttons">
+                    <input type="submit" value="Google Search">
+                    <input type="submit" name="btnI" value="I'm Feeling Lucky">
+                </div>
+            </div>
+            
+            <div class="grid">
+                <a href="./image.html">Image Search</a>
+                <a href="./advanced.html">Advanced Search</a>
+            </div>
+        </form>
+    </body>
+</html>
+
+
